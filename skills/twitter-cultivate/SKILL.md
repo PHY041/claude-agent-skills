@@ -1,6 +1,21 @@
 ---
 name: twitter-cultivate
 description: Twitter/X account cultivation and growth system. Checks account health (TweepCred, shadowban), analyzes tweets, finds engagement opportunities, recommends unfollows, and tracks progress. Triggers on "/twitter-cultivate", "check my twitter", "twitter health", "grow my twitter", "twitter maintenance", "fix my twitter reach".
+inputs:
+  - name: twitter_handle
+    type: string
+    required: true
+    description: Your Twitter/X handle (without @) to run cultivation on
+outputs:
+  - name: health_report
+    type: json
+    description: Account health metrics including TweepCred score, shadowban status, follower/following ratio
+  - name: unfollow_recommendations
+    type: list
+    description: List of accounts recommended for unfollowing (inactive, non-reciprocal, or low-value)
+  - name: opportunities
+    type: list
+    description: List of engagement opportunities — trending posts or accounts worth replying to
 ---
 
 # Twitter Account Cultivation Skill

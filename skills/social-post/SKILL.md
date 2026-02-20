@@ -1,6 +1,29 @@
 ---
 name: social-post
 description: Post to social media platforms using a multi-provider social posting API. Use when you want to post to Twitter, LinkedIn, Instagram, Facebook, TikTok, Threads, or Bluesky. Triggers on "post to twitter", "post to instagram", "social media post", "share on linkedin", "publish to social", or any social posting request.
+inputs:
+  - name: content
+    type: string
+    required: true
+    description: The text content to post
+  - name: platforms
+    type: list
+    required: true
+    description: List of platforms to post to (e.g. ["twitter", "linkedin"])
+  - name: media_urls
+    type: list
+    required: false
+    description: Optional list of media URLs to attach to the post
+outputs:
+  - name: post_id
+    type: string
+    description: The ID of the created post
+  - name: provider
+    type: string
+    description: The provider/platform that successfully posted
+  - name: success
+    type: bool
+    description: Whether the post was successfully published
 ---
 
 # Social Posting Skill

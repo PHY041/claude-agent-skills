@@ -35,6 +35,19 @@ tags:
   - xpoz
   - intent
   - discovery
+inputs:
+  - name: product_description
+    type: string
+    required: false
+    description: Plain-text description of your product and the problems it solves (use this OR product_url)
+  - name: product_url
+    type: string
+    required: false
+    description: Your product's website URL — skill will auto-profile it to generate search queries (use this OR product_description)
+outputs:
+  - name: leads
+    type: list
+    description: Scored leads ready for outreach review, each with {platform, username, score, url, outreach_draft}
 ---
 
 # Lead Generation

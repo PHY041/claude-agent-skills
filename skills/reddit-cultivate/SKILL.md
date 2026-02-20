@@ -1,6 +1,19 @@
 ---
 name: reddit-cultivate
 description: Reddit account cultivation for founders and indie developers. Uses AppleScript to control real Chrome — undetectable by anti-bot systems. Checks karma, finds rising posts, drafts comments, and posts directly. Triggers on "/reddit-cultivate", "check my reddit", "reddit maintenance", "find reddit opportunities", "build reddit karma".
+inputs:
+  - name: subreddits
+    type: list
+    required: true
+    description: List of subreddits to scan and cultivate presence in (e.g. ["r/SideProject", "r/ClaudeAI"])
+  - name: topic_context
+    type: string
+    required: false
+    description: Optional topic or product context to guide comment relevance
+outputs:
+  - name: comments_posted
+    type: list
+    description: List of comments posted, each with {id, url, subreddit, quality_score}
 ---
 
 # Reddit Cultivation Skill (AppleScript Chrome Control)

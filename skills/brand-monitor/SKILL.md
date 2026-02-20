@@ -1,6 +1,25 @@
 ---
 name: brand-monitor
 description: Reddit brand & market intelligence engine. AI-powered onboarding — give it a brand name and it auto-generates the monitoring strategy. Supports multi-brand, layered subreddit monitoring, real-time alerts, and daily digests. Triggers on "/brand-monitor", "monitor [brand]", "check brand", "brand health", "market intelligence".
+inputs:
+  - name: brand_name
+    type: string
+    required: true
+    description: The brand or competitor name to monitor on Reddit
+  - name: scan_tiers
+    type: list
+    required: false
+    description: Subreddit tiers to scan — A (high-signal), B (niche), C (broad). Defaults to all tiers.
+outputs:
+  - name: alerts
+    type: list
+    description: List of high-urgency mentions requiring immediate attention
+  - name: digest
+    type: text
+    description: Human-readable daily digest of brand mentions and sentiment
+  - name: buyer_signals
+    type: list
+    description: List of posts/comments showing purchase intent or competitor dissatisfaction
 ---
 
 # Brand Monitor — Reddit Brand & Market Intelligence Engine

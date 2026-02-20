@@ -1,6 +1,18 @@
 ---
 name: github-monitor
 description: Monitor your GitHub repos for new projects and significant updates. Generates Reddit + Twitter draft posts for approval before publishing. Triggers on "check my github", "github monitor", "new repos", or any GitHub monitoring request.
+inputs:
+  - name: github_username
+    type: string
+    required: true
+    description: GitHub username whose public repos to monitor
+outputs:
+  - name: new_repos
+    type: list
+    description: List of new or recently updated repos, each with {name, description, url, pushed_at}
+  - name: ship_drafts
+    type: list
+    description: Social media draft posts for each new repo, each with {platform, content}
 ---
 
 # GitHub Monitor Skill

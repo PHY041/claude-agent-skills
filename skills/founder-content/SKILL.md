@@ -1,6 +1,23 @@
 ---
 name: founder-content
 description: Complete content creation and multiplication system for founders and indie hackers. Use for writing social posts, repurposing content, creating threads, build-in-public updates, or content planning. Triggers on "write a post", "create content", "repurpose this", "thread", "build in public", "ship update", "content calendar", "turn this into posts".
+inputs:
+  - name: idea
+    type: string
+    required: true
+    description: The core idea, topic, or update to turn into platform-native content
+  - name: target_platforms
+    type: list
+    required: true
+    description: Platforms to generate content for (e.g. ["twitter", "linkedin", "reddit"])
+  - name: source_data
+    type: json
+    required: false
+    description: Optional structured data (repo README, stats, metrics) to enrich the content
+outputs:
+  - name: drafts
+    type: json
+    description: Dict of platform-native content drafts keyed by platform name (e.g. {"twitter": "...", "linkedin": "..."})
 ---
 
 # Founder Content System

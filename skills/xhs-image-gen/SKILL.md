@@ -1,6 +1,15 @@
 ---
 name: xhs-image-gen
 description: Generate Xiaohongshu (小红书) carousel images (3:4, 1080x1440) from structured content. Creates professional slide decks with Chinese typography and proper XHS formatting. Triggers on "做小红书图", "xhs images", "generate xhs slides", "小红书配图", "carousel images", or any XHS image generation request.
+inputs:
+  - name: content_json
+    type: json
+    required: true
+    description: Structured JSON with a slides array — each slide has title, body, and optional image_hint fields
+outputs:
+  - name: image_files
+    type: list
+    description: List of file paths to the generated PNG carousel images (1080x1440, 3:4 ratio)
 ---
 
 # XHS Image Generator Skill

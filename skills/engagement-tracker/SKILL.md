@@ -1,6 +1,18 @@
 ---
 name: engagement-tracker
 description: Track engagement metrics on all posted content (Reddit comments, Twitter replies, original posts). Runs 24h after posting to measure performance. Produces weekly analysis with actionable insights. Triggers on "check engagement", "track metrics", "how did my posts do", "engagement report", "performance analysis".
+inputs:
+  - name: date_range
+    type: string
+    required: true
+    description: Time window to pull metrics for (e.g. "yesterday", "last 7 days", "2026-02-19")
+outputs:
+  - name: metrics
+    type: list
+    description: List of per-post engagement data, each with {platform, url, upvotes, views, replies}
+  - name: weekly_summary
+    type: text
+    description: Human-readable weekly analysis with top performers and actionable insights (only present for multi-day ranges)
 ---
 
 # Engagement Tracker Skill

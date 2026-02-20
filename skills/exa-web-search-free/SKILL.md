@@ -2,6 +2,19 @@
 name: exa-web-search-free
 description: Free AI-powered search via Exa MCP. Web search for news/info, code search for docs/examples from GitHub/StackOverflow, company research for business intel. No API key needed.
 metadata: {"openclaw":{"emoji":"🔍","requires":{"bins":["mcporter"]}}}
+inputs:
+  - name: query
+    type: string
+    required: true
+    description: The search query string
+  - name: search_type
+    type: string
+    required: false
+    description: Type of search — "web" (default), "code" (GitHub/StackOverflow), or "company" (business intel)
+outputs:
+  - name: results
+    type: list
+    description: List of search results, each with {title, url, snippet}
 ---
 
 # Exa Web Search (Free)

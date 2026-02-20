@@ -8,7 +8,18 @@ Inspired by [apify/agent-skills](https://github.com/apify/agent-skills).
 
 ---
 
-## Skills
+## Composite Skills
+
+Composite skills orchestrate multiple atomic skills with defined I/O contracts and feedback loops. One trigger → full workflow.
+
+| Composite | Orchestrates | Description |
+|-----------|-------------|-------------|
+| [content-flywheel](composite/content-flywheel/) | ship-digest → founder-content → social-post → engagement-tracker → content-multiply | Full build-in-public content loop |
+| [gtm-engine](composite/gtm-engine/) | brand-monitor → lead-generation → (scoring) → outreach | Competitive intel + lead pipeline |
+
+---
+
+## Atomic Skills
 
 | Skill | Description |
 |-------|-------------|

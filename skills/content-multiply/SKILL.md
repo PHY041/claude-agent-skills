@@ -1,6 +1,15 @@
 ---
 name: content-multiply
 description: Data-driven content multiplication engine. Detects high-performing posts via engagement data, then auto-generates adapted versions for other platforms. One piece of content → 3-5 derivatives. Triggers on "multiply content", "repurpose top posts", "content multiply", "cross-post winners", "what should I repurpose".
+inputs:
+  - name: engagement_data
+    type: json
+    required: true
+    description: Engagement metrics from engagement-tracker output — list of {platform, url, upvotes, views, replies}
+outputs:
+  - name: derivatives
+    type: list
+    description: List of repurposed content pieces, each with {source_url, platform, content, suggested_date}
 ---
 
 # Content Multiplication Engine

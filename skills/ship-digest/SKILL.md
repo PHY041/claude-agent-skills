@@ -1,6 +1,18 @@
 ---
 name: ship-digest
 description: Detect new GitHub repos and generate formatted ship announcements for social media. Monitors your GitHub profile for new repos pushed today, writes a technical digest, and drafts Twitter/Reddit posts for approval. Triggers on "ship digest", "new repos", "what did I ship", "github ship", or any shipping announcement request.
+inputs:
+  - name: github_username
+    type: string
+    required: true
+    description: GitHub username to check for newly pushed repos
+outputs:
+  - name: new_repos
+    type: list
+    description: List of new repos detected today, each with {name, description, url, pushed_at, readme_summary}
+  - name: social_drafts
+    type: list
+    description: Draft social posts for each repo, each with {hook_type, content, platform}
 ---
 
 # Ship Digest Skill
