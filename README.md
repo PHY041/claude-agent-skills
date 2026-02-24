@@ -69,6 +69,16 @@ cp -r skills/reddit-cultivate ~/.openclaw/skills/
 
 ---
 
+## Platform-Specific Packages
+
+Skills in this repo are general-purpose. For platform-specific skill packages with deeper integration:
+
+| Package | Platform | Description |
+|---------|----------|-------------|
+| [claude-skill-twitter](https://github.com/PHY041/claude-skill-twitter) | Twitter/X | Account growth, keyword intel (200+ tweets), content strategy. Powered by rnet (bypasses Cloudflare) |
+| [claude-skill-reddit](https://github.com/PHY041/claude-skill-reddit) | Reddit | Account cultivation, karma tracking, subreddit engagement |
+| [claude-skill-devto](https://github.com/PHY041/claude-skill-devto) | DEV.to | Article publishing, CSRF API integration, tag management |
+
 ## Built by
 
 [PHY041](https://github.com/PHY041) — founder building in public
