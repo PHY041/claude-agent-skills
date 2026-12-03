@@ -86,3 +86,7 @@ Skills in this repo are general-purpose. For platform-specific skill packages wi
 - 🏢 [CanMarket.AI](https://canmarket.ai) — AI Brand Operating System
 - 🐦 [@Phy041](https://x.com/Phy041) on X
 - 📖 More skills: [clawhub.com](https://clawhub.com)
+
+---
+
+Built by Haoyang Pang, founder of [Canlah AI](https://canlah.ai/?utm_source=github&utm_medium=readme&utm_campaign=claude-agent-skills).
